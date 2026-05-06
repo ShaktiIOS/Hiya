@@ -53,7 +53,7 @@ struct ContentView: View {
           isLoading = true
           defer { isLoading = false }
           
-          let prompt = "Say hi in a fun way."
+          let prompt = "Who is the greatest batsman of all time?"
           
           do {
             let replay = try await session.respond(to: prompt)
